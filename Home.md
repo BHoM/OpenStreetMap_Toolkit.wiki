@@ -2,7 +2,7 @@
 ## Getting started
 ### See the example files in the examples folder of this toolkit:
 - Search in a bounding box
-![bounding box search](../examples/Images/boundingbox.jpg)
+![bounding box search](../../examples/Images/boundingbox.jpg)
 - Search by centre radius
 ![centre radius search](examples/Images/radius.jpg)
 - Search in a polygon
